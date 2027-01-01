@@ -31,6 +31,13 @@ st.markdown("""
     background-color: #E8E4D6;
 }
 
+/* Sidebar navigation text visibility */
+[data-testid="stSidebar"] div[role="radiogroup"] label,
+[data-testid="stSidebar"] div[role="radiogroup"] label p {
+    color: #39452F !important;
+    opacity: 1 !important;
+}
+
 h1, h2, h3 {
     color: #39452F !important;
     font-family: Georgia, serif;
